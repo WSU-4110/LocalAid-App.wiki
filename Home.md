@@ -1,4 +1,4 @@
-# ### LocalAid – Community Help Web App
+# LocalAid – Community Help Web App
 Welcome to the official Wiki for LocalAid, a platform designed to connect neighbors by allowing them to post and respond to help requests within their community.
 
 ## Project Overview
